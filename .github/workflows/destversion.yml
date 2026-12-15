@@ -32,26 +32,29 @@ jobs:
     timeout-minutes: 120
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 1
           persist-credentials: false
 
       - name: Setup environment
         run: |
+          # 忽略文件模式差异：网页上传的文件没有可执行位，chmod 后会显示成未暂存修改，
+          # 导致后面的 rebase 直接报 "You have unstaged changes" 而失败
+          git config --local core.fileMode false
           chmod +x scripts/*.sh
           python3 --version
 
       - name: Collect versions
         run: |
           if [ "${{ inputs.action }}" = "baseline" ]; then
-            ./scripts/monitor.sh collect --deep
+            bash scripts/monitor.sh collect --deep
           else
-            ./scripts/monitor.sh collect
+            bash scripts/monitor.sh collect
           fi
 
       - name: Regenerate release log
-        run: ./scripts/monitor.sh log
+        run: bash scripts/monitor.sh log
 
       - name: Commit catalog
         run: |
@@ -60,16 +63,21 @@ jobs:
           git add versions.json RELEASE_LOG.md
           if git diff --cached --quiet; then
             echo "no changes"
-          else
-            git commit -m "chore: update versions $(date -u +%F)"
-            BRANCH="${GITHUB_REF_NAME:-main}"
-            for i in 1 2 3; do
-              git fetch origin "$BRANCH"
-              git rebase "origin/$BRANCH" || { git rebase --abort; sleep 5; continue; }
-              if git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$BRANCH"; then
-                exit 0
-              fi
-              sleep 5
-            done
-            exit 1
+            exit 0
           fi
+          git commit -m "chore: update versions $(date -u +%F)"
+          BRANCH="${GITHUB_REF_NAME:-main}"
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3; do
+            # 先直接推：远端没变动时一次成功，不会触发 rebase
+            if git push "$REMOTE" "HEAD:$BRANCH"; then
+              echo "pushed on attempt $i"
+              exit 0
+            fi
+            echo "push rejected, attempt $i, rebasing on origin/$BRANCH"
+            git fetch origin "$BRANCH"
+            git -c rebase.autoStash=true rebase "origin/$BRANCH" || git rebase --abort || true
+            sleep 5
+          done
+          echo "push failed after 3 attempts"
+          exit 1
