@@ -6,10 +6,11 @@
 
 ## 剪映 (国内版)
 
-### Windows x64 (126)
+### Windows x64 (127)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | **12.0.0.15020** | 1.1 GiB | `ECAF5607` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_0_0_15020_jianyingpro_0_creatortool.exe) |
 | 2026-12-03 | **11.9.3.14954** | 949.9 MiB | `0b771c09` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14954_jianyingpro_msstore_creatortool.exe) |
 | 2026-12-01 | **11.9.3.14945** | 949.8 MiB | `41805ff0` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14945_jianyingpro_0_creatortool.exe) |
 | 2026-11-29 | **11.9.2.14929** | 949.9 MiB | `cf9e513a` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_2_14929_jianyingpro_0_creatortool.exe) |
@@ -153,10 +154,11 @@
 | 2026-11-03 | **5.5.0.9965** | 837.1 MiB | `-` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_5_5_0_9965_jianyingpro_0_creatortool.dmg) |
 | 2026-11-03 | **4.2.0-beta-nvidia** | 902.7 MiB | `-` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_4_2_0_jianyingpro_beta_nvidia_creatortool.dmg) |
 
-### Android (12)
+### Android (13)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | **22.6.0** | 481.7 MiB | `-` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_226001600/videocut_360_1775_jianrong_v18076_226001600_4d3e_1797318413.apk) |
 | 2026-12-08 | **22.5.0** | 478.8 MiB | `acb2e7d8` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_225001600/videocut_360_1775_jianrong_v18076_225001600_89ca_1796713451.apk) |
 | 2026-12-02 | **22.4.0** | 470.1 MiB | `c9f7464a` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_224001600/videocut_360_1775_jianrong_v18076_224001600_2378_1796114432.apk) |
 | 2026-11-24 | **22.3.0** | 465.6 MiB | `e14bfdc6` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_223001600/videocut_360_1775_jianrong_v18076_223001600_681c_1795505615.apk) |
@@ -282,10 +284,12 @@
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [下载](https://cdn.storeedgefd.dsx.mp.microsoft.com/wus2/cachedpackages/75794860/3182ca1d-d6c4-4153-b08a-881238c2b4e1/189b2981705b17527380984200f8d929899935fb50cc9545226259088f5af08e/file) |
 | 2026-11-12 | **Unknown** | 610.3 MiB | `be018962` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_8_0_4215_capcutpc_msstore_arm64ec_arm64ec.exe) |
 
-### macOS (30)
+### macOS (32)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | **10.1.0-beta2.4927** | 1.3 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0-beta2_4927_capcutpc_beta_creatortool_nosandbox.dmg) |
+| 2026-12-15 | **10.0.0.4893** | 1.3 GiB | `b4c871a6` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4893_capcutpc_0_creatortool_nosandbox.dmg) |
 | 2026-12-07 | **10.0.0-beta6.4885** | 1.3 GiB | `8773643a` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0-beta6_4885_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-04 | **10.0.0-beta5.4884** | 1.3 GiB | `1f993699` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0-beta5_4884_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-03 | **10.0.0-beta4.4880** | 1.3 GiB | `fad420f6` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0-beta4_4880_capcutpc_beta_creatortool_nosandbox.dmg) |
