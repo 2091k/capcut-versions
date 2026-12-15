@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>剪映专业版 · 各版本官方下载地址</title>
+<title>剪映 / CapCut · 各版本官方下载地址</title>
 <style>
   :root{
     --bg:#0b0e12;
@@ -54,7 +54,7 @@
   .logo svg{width:20px;height:20px}
   h1{font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.25}
   h1 span{color:var(--accent)}
-  .sub{color:var(--text-dim);font-size:14px;margin-top:8px;max-width:720px}
+  .sub{color:var(--text-dim);font-size:14px;margin-top:8px;max-width:760px}
   .sub code{font-family:var(--mono);font-size:12.5px;color:var(--text);background:rgba(255,255,255,.05);padding:1px 6px;border-radius:5px}
 
   /* ---------- meta chips ---------- */
@@ -118,10 +118,24 @@
   .btn-ghost{background:transparent}
   .btn svg{width:15px;height:15px;flex:0 0 auto}
 
+  /* ---------- filters ---------- */
+  .filters{display:grid;gap:10px;margin:30px 0 14px}
+  .frow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .flabel{flex:0 0 auto;width:34px;font-size:12.5px;color:var(--text-faint);letter-spacing:.04em}
+  .seg{display:inline-flex;background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+  .seg button{
+    border:0;background:transparent;color:var(--text-dim);font-family:inherit;font-size:13px;
+    padding:7px 13px;border-radius:8px;cursor:pointer;transition:.16s;white-space:nowrap;
+  }
+  .seg button:hover{color:var(--text)}
+  .seg button.on{background:var(--card-hover);color:var(--text);box-shadow:inset 0 0 0 1px var(--line)}
+  .seg .cnt{margin-left:6px;font-size:11px;color:var(--text-faint);font-variant-numeric:tabular-nums}
+  .seg button.on .cnt{color:var(--accent)}
+
   /* ---------- toolbar ---------- */
   .toolbar{
     display:flex;gap:10px;align-items:center;flex-wrap:wrap;
-    margin:30px 0 14px;
+    margin:0 0 14px;
   }
   .search{
     position:relative;flex:1 1 240px;min-width:0;
@@ -134,12 +148,6 @@
   }
   .search input::placeholder{color:var(--text-faint)}
   .search input:focus{border-color:var(--accent-line);background:#0c1218;box-shadow:0 0 0 3px var(--accent-soft)}
-  .seg{display:inline-flex;background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
-  .seg button{
-    border:0;background:transparent;color:var(--text-dim);font-family:inherit;font-size:13px;
-    padding:7px 13px;border-radius:8px;cursor:pointer;transition:.16s;white-space:nowrap;
-  }
-  .seg button.on{background:var(--card-hover);color:var(--text);box-shadow:inset 0 0 0 1px var(--line)}
 
   /* ---------- table ---------- */
   .table-card{
@@ -147,7 +155,7 @@
     overflow:hidden;box-shadow:var(--shadow);
   }
   .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;min-width:760px}
+  table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;min-width:780px}
   thead th{
     position:sticky;top:0;z-index:2;
     background:#101720;
@@ -172,8 +180,31 @@
     color:var(--text-dim);background:transparent;border:1px solid var(--line);
     font-weight:600;letter-spacing:0;font-family:var(--mono);font-size:10.5px;padding:1px 6px;
   }
-  .build{font-family:var(--mono);font-size:12.5px;color:var(--text-dim);font-variant-numeric:tabular-nums}
-  .size{font-variant-numeric:tabular-nums;white-space:nowrap}
+  /* 平台分组标题行 */
+  tr.grp td{
+    background:#0d141a;padding:11px 16px;border-bottom:1px solid var(--line);
+    border-top:1px solid var(--line-soft);
+  }
+  tbody tr.grp:first-child td{border-top:0}
+  tr.grp:hover{background:transparent}
+  .grp-name{
+    position:relative;padding-left:11px;
+    font-size:13.5px;font-weight:700;color:var(--text);letter-spacing:.01em;
+  }
+  .grp-name::before{
+    content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);
+    width:3px;height:13px;border-radius:2px;background:var(--accent);
+  }
+  .grp-cnt{margin-left:10px;font-size:12px;color:var(--text-faint);font-variant-numeric:tabular-nums}
+  .plat{display:flex;align-items:center;gap:8px;flex-wrap:wrap;white-space:nowrap}
+  .pf{
+    font-size:10.5px;font-weight:700;letter-spacing:.02em;
+    color:var(--accent);background:var(--accent-soft);border:1px solid rgba(22,216,198,.25);
+    padding:1px 7px;border-radius:5px;line-height:1.6;
+  }
+  .pf.capcut{color:#9fb4ff;background:rgba(110,140,255,.12);border-color:rgba(110,140,255,.3)}
+  .pn{font-family:var(--mono);font-size:12px;color:var(--text-dim)}
+  .build{font-family:var(--mono);font-size:12.5px;color:var(--text-dim);font-variant-numeric:tabular-nums}  .size{font-variant-numeric:tabular-nums;white-space:nowrap}
   .size small{color:var(--text-faint);font-size:12px}
   .date{color:var(--text-dim);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
   .date small{color:var(--text-faint);font-size:11px}
@@ -224,18 +255,25 @@
     .hero-url{flex-direction:column;align-items:stretch;gap:8px}
     .url-box{flex:none;width:100%;font-size:12px}
     .hero-url .btn{width:100%}
-    .toolbar{display:grid;grid-template-columns:1fr;gap:10px;margin:22px 0 12px}
+    .filters{margin:22px 0 12px}
+    .frow{flex-direction:column;align-items:stretch;gap:6px}
+    .flabel{width:auto}
+    .seg{display:flex;flex-wrap:wrap;gap:4px}
+    .seg button{flex:1 1 30%;text-align:center;padding:8px 4px;font-size:12.5px}
+    .seg .cnt{margin-left:4px}
+    .toolbar{display:grid;grid-template-columns:1fr;gap:10px}
     .search{width:100%}
-    .seg{display:grid;grid-template-columns:1fr 1fr}
-    .seg button{text-align:center}
     thead{display:none}
     table{min-width:0;width:100%}
     tbody tr{display:grid;grid-template-columns:1fr;gap:5px;padding:16px 15px}
     tbody tr:last-child{border-bottom:0}
+    tbody tr.grp{display:block;padding:12px 15px;gap:0}
+    tbody tr.grp td{display:block;padding:0;border:0}
+    .grp-cnt{display:block;margin:4px 0 0 11px}
     td{padding:0;border:0}
     td:nth-child(1){grid-column:1}
-    td:nth-child(2){grid-column:1;color:var(--text-faint)}
-    td:nth-child(3){grid-column:1}
+    td:nth-child(2){grid-column:1}
+    td:nth-child(3){grid-column:1;color:var(--text-faint);font-size:13px}
     td:nth-child(4){grid-column:1}
     .actions{grid-column:1;margin-top:10px;flex-direction:row;justify-content:flex-start}
     .dl-btn{flex:1;justify-content:center;height:38px}
@@ -257,8 +295,8 @@
         </svg>
       </div>
       <div>
-        <h1>剪映专业版 · 各版本<span>官方下载地址</span></h1>
-        <p class="sub">全部为官方 CDN 直链（<code>lf3-package.vlabstatic.com</code>），从上到下由新到旧；点击即可下载完整离线安装包，无需经过在线引导器。</p>
+        <h1>剪映 / CapCut · 各版本<span>官方下载地址</span></h1>
+        <p class="sub">全部为官方 CDN 直链，覆盖 Windows（x64 / ARM64）、macOS（dmg）、Android（apk）；从上到下由新到旧，点击即可下载完整离线安装包，无需经过在线引导器。</p>
       </div>
     </div>
 
@@ -275,7 +313,7 @@
       <div class="hero-meta">
         <span id="heroSize">—</span>
         <span id="heroDate">—</span>
-        <span>Windows x64 · 完整离线包</span>
+        <span id="heroPlat">—</span>
       </div>
       <div class="hero-url">
         <div class="url-box" id="heroUrl" title=""></div>
@@ -291,10 +329,30 @@
     </div>
   </header>
 
+  <div class="filters">
+    <div class="frow">
+      <span class="flabel">产品</span>
+      <div class="seg" id="segProduct" role="group" aria-label="产品筛选">
+        <button class="on" data-v="jianying" type="button">剪映<b class="cnt" data-cnt="jianying"></b></button>
+        <button data-v="capcut" type="button">CapCut<b class="cnt" data-cnt="capcut"></b></button>
+      </div>
+    </div>
+    <div class="frow">
+      <span class="flabel">平台</span>
+      <div class="seg" id="segPlatform" role="group" aria-label="平台筛选">
+        <button data-v="all" type="button">全部<b class="cnt" data-cnt="all"></b></button>
+        <button class="on" data-v="win-x64" type="button">Windows x64<b class="cnt" data-cnt="win-x64"></b></button>
+        <button data-v="win-arm64" type="button">Windows ARM64<b class="cnt" data-cnt="win-arm64"></b></button>
+        <button data-v="mac" type="button">macOS<b class="cnt" data-cnt="mac"></b></button>
+        <button data-v="android" type="button">Android<b class="cnt" data-cnt="android"></b></button>
+      </div>
+    </div>
+  </div>
+
   <div class="toolbar">
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="搜索版本号或构建号，如 11.9 / 14954" autocomplete="off">
+      <input id="q" type="search" placeholder="搜索版本号、构建号或文件名，如 11.9 / 14954 / dmg" autocomplete="off">
     </div>
     <div class="seg" role="group" aria-label="排序">
       <button class="on" data-sort="desc" type="button">新 → 旧</button>
@@ -308,7 +366,7 @@
         <thead>
           <tr>
             <th>版本</th>
-            <th>构建号</th>
+            <th>产品 / 平台</th>
             <th>文件大小</th>
             <th>日期</th>
             <th style="text-align:right">操作</th>
@@ -330,42 +388,87 @@
 // ---------- 配置 ----------
 const DATA_URL  = "versions.json";        // http(s) 下实时读取
 const LOCAL_URL = "versions.local.js";    // file:// 下退回的本地副本（scripts/build_local_data.py 生成）
-const PRODUCT  = "jianying";          // 国内版剪映
-const PLATFORM = "win-x64";           // 本页只列 Windows x64 专业版
-const VERSION_RE = /^\d+(?:\.\d+){3}$/;
+
+const PROD_NAME = { jianying: "剪映", capcut: "CapCut" };
+const PLAT_NAME = {
+  "win-x64":   "Windows x64",
+  "win-arm64": "Windows ARM64",
+  "mac":       "macOS",
+  "android":   "Android"
+};
+// 分组展示顺序
+const PLAT_ORDER = ["win-x64", "win-arm64", "mac", "android"];
 
 // ---------- 数据整理 ----------
 let DATA = [];
 let sortDir = "desc";
+let fProduct = "jianying";
+let fPlatform = "win-x64";
 let stateMsg = "正在读取 versions.json …";
+
+function fileType(url, platform){
+  const m = String(url || "").toLowerCase().match(/\.(exe|dmg|apk|zip|msi|pkg)(?:$|\?)/);
+  if (m) return m[1];
+  return platform === "mac" ? "dmg" : platform === "android" ? "apk" : "exe";
+}
+
+// 版本号拆成最多 4 段数字，非数字段（beta 等）记为预发布
+function vkey(v){
+  const parts = String(v || "").toLowerCase().split(/[.\-_+ ]+/).filter(Boolean);
+  const nums = [];
+  let pre = 0;
+  for (const p of parts){
+    if (/^\d+$/.test(p)) nums.push(Number(p));
+    else pre = -1;
+  }
+  while (nums.length < 4) nums.push(0);
+  return { nums: nums.slice(0, 4), pre };
+}
+function cmpVer(a, b){
+  const A = vkey(a), B = vkey(b);
+  for (let i = 0; i < 4; i++) if (A.nums[i] !== B.nums[i]) return A.nums[i] - B.nums[i];
+  if (A.pre !== B.pre) return A.pre - B.pre;
+  return 0;
+}
+
+// 同一平台内版本号可比，按版本号排；版本号相同再看日期。
+// 跨平台的分组顺序由 PLAT_ORDER 固定，不参与比较。
+function cmpList(a, b){
+  const v = cmpVer(a.ver, b.ver);
+  if (v) return v;
+  const da = a.date || "0000-00-00", db = b.date || "0000-00-00";
+  return da === db ? 0 : (da < db ? -1 : 1);
+}
 
 function normalize(entries){
   const out = [];
   (entries || []).forEach(e => {
     if (!e || e.dead) return;
-    if (e.product !== PRODUCT || e.platform !== PLATFORM) return;
+    const product = String(e.product || "");
+    const platform = String(e.platform || "");
+    if (!PROD_NAME[product] || !PLAT_NAME[platform]) return;
     const v = String(e.version || "");
-    if (!VERSION_RE.test(v)) return;
+    if (!/\d/.test(v)) return;
     if (!e.url) return;
-    const p = v.split(".");
     out.push({
-      ver: p.slice(0, 3).join("."),
-      build: p[3],
+      ver: v,
       full: v,
+      product,
+      platform,
       bytes: Number(e.size) || 0,
       date: e.release_date || e.first_seen || "",
       est: !e.release_date,
       source: String(e.source || ""),
       url: e.url,
       sha256: String(e.sha256 || ""),
-      asset: String(e.asset_name || "")
+      asset: String(e.asset_name || ""),
+      ext: fileType(e.url, platform)
     });
   });
   return out;
 }
 
 const fmtSize = b => b ? (b / 1024 / 1024).toFixed(1) + " MB" : "—";
-const byBuild = (a, b) => Number(a.build) - Number(b.build);
 
 // ---------- DOM ----------
 const rowsEl  = document.getElementById("rows");
@@ -381,46 +484,89 @@ function iconDown(){
 
 function render(){
   const kw = qEl.value.trim().toLowerCase();
-  const maxBuild = DATA.length ? Math.max(...DATA.map(d => Number(d.build))) : -1;
 
-  let list = DATA.slice().sort((a, b) => sortDir === "desc" ? byBuild(b, a) : byBuild(a, b));
+  const base = DATA.filter(d =>
+    (fProduct === "all" || d.product === fProduct) &&
+    (fPlatform === "all" || d.platform === fPlatform));
 
-  if (kw) list = list.filter(d =>
+  const match = d => !kw ||
     d.full.toLowerCase().includes(kw) ||
-    d.build.includes(kw) ||
     d.url.toLowerCase().includes(kw) ||
-    d.asset.toLowerCase().includes(kw));
+    d.asset.toLowerCase().includes(kw) ||
+    d.ext.includes(kw) ||
+    PLAT_NAME[d.platform].toLowerCase().includes(kw) ||
+    PROD_NAME[d.product].toLowerCase().includes(kw);
 
-  rowsEl.innerHTML = list.map(d => {
-    const isLatest = Number(d.build) === maxBuild;
-    const src = d.source && d.source !== "winget" ? `<span class="badge src">${d.source}</span>` : "";
-    return `<tr>
-      <td>
-        <div class="ver">
-          <span class="ver-num">${d.full}</span>
-          ${isLatest ? '<span class="badge">最新</span>' : ""}
-          ${src}
-        </div>
-      </td>
-      <td class="build">${d.build}</td>
-      <td class="size">${fmtSize(d.bytes)}</td>
-      <td class="date">${d.date || "—"}${d.est ? '<small title="官方未公布发布日期，此处为首次收录日期"> 收录</small>' : ""}</td>
-      <td>
-        <div class="actions">
-          <button class="icon-btn" type="button" data-copy="${d.url}" title="复制直链" aria-label="复制直链">${iconCopy()}</button>
-          <a class="dl-btn" href="${d.url}" target="_blank" rel="noopener" title="${d.asset || d.url}">${iconDown()}下载</a>
-        </div>
-      </td>
-    </tr>`;
+  // 按平台分组，顺序固定：Windows x64 → Windows ARM64 → macOS → Android
+  const groups = [];
+  PLAT_ORDER.forEach(p => {
+    if (fPlatform !== "all" && fPlatform !== p) return;
+    const items = base.filter(d => d.platform === p && match(d));
+    if (!items.length) return;
+    groups.push({
+      plat: p,
+      items: items.sort((a, b) => sortDir === "desc" ? cmpList(b, a) : cmpList(a, b))
+    });
+  });
+
+  // 每个产品/平台组合里版本号最高的标「最新」
+  const topOf = {};
+  base.forEach(d => {
+    const k = d.product + "|" + d.platform;
+    if (!topOf[k] || cmpVer(d.ver, topOf[k]) > 0) topOf[k] = d.ver;
+  });
+
+  const showHeader = fPlatform === "all" && groups.length > 1;
+
+  rowsEl.innerHTML = groups.map(g => {
+    const jy = g.items.filter(d => d.product === "jianying").length;
+    const cc = g.items.length - jy;
+    const split = (jy && cc) ? ` · 剪映 ${jy} / CapCut ${cc}` : "";
+    const head = showHeader
+      ? `<tr class="grp"><td colspan="5"><span class="grp-name">${PLAT_NAME[g.plat]}</span>`
+        + `<span class="grp-cnt">${g.items.length} 个版本${split}</span></td></tr>`
+      : "";
+
+    return head + g.items.map(d => {
+      const isLatest = topOf[d.product + "|" + d.platform] === d.ver;
+      const src = d.source && d.source !== "winget" ? `<span class="badge src">${d.source}</span>` : "";
+      const pfCls = d.product === "capcut" ? "pf capcut" : "pf";
+      return `<tr>
+        <td>
+          <div class="ver">
+            <span class="ver-num">${d.full}</span>
+            ${isLatest ? '<span class="badge">最新</span>' : ""}
+            ${src}
+          </div>
+        </td>
+        <td>
+          <div class="plat">
+            <span class="${pfCls}">${PROD_NAME[d.product]}</span>
+            <span class="pn">${PLAT_NAME[d.platform]}</span>
+            <span class="badge src">${d.ext}</span>
+          </div>
+        </td>
+        <td class="size">${fmtSize(d.bytes)}</td>
+        <td class="date">${d.date || "—"}${d.est ? '<small title="官方未公布发布日期，此处为首次收录日期"> 收录</small>' : ""}</td>
+        <td>
+          <div class="actions">
+            <button class="icon-btn" type="button" data-copy="${d.url}" title="复制直链" aria-label="复制直链">${iconCopy()}</button>
+            <a class="dl-btn" href="${d.url}" target="_blank" rel="noopener" title="${d.asset || d.url}">${iconDown()}下载</a>
+          </div>
+        </td>
+      </tr>`;
+    }).join("");
   }).join("");
 
-  const none = !list.length;
-  emptyEl.hidden = !none;
-  if (none) emptyEl.textContent = DATA.length ? "没有匹配的版本，换个关键词试试" : stateMsg;
+  const total = groups.reduce((n, g) => n + g.items.length, 0);
+  emptyEl.hidden = !!total;
+  if (!total) emptyEl.textContent = DATA.length ? "没有匹配的版本，换个筛选条件或关键词试试" : stateMsg;
 
   rowsEl.querySelectorAll("[data-copy]").forEach(b => {
     b.addEventListener("click", () => copy(b.dataset.copy, "直链已复制"));
   });
+
+  paintHeader(base);
 }
 
 function copy(text, msg){
@@ -446,15 +592,22 @@ function toast(msg){
   tTimer = setTimeout(() => t.classList.remove("show"), 1900);
 }
 
-// ---------- 顶部 hero + 统计 ----------
-function paintHeader(updatedAt){
-  const latest = DATA.slice().sort((a, b) => byBuild(b, a))[0];
+// ---------- 顶部 hero ----------
+function paintHeader(base){
+  // hero 固定在主平台（默认 Windows x64）里取版本号最高的一条，
+  // 避免切到「全部平台」时被安卓 22.x 这种不同编号体系的版本顶上去
+  const plat = fPlatform === "all" ? PLAT_ORDER[0] : fPlatform;
+  const pool = (base || []).filter(d => d.platform === plat);
+  const latest = pool.slice().sort((a, b) => cmpList(b, a))[0]
+    || (base || []).slice().sort((a, b) => cmpList(b, a))[0];
   const heroUrl = document.getElementById("heroUrl");
   const heroDl  = document.getElementById("heroDl");
   if (latest){
     document.getElementById("heroVer").textContent  = latest.full;
     document.getElementById("heroSize").textContent = fmtSize(latest.bytes);
     document.getElementById("heroDate").textContent = latest.date ? `发布/收录于 ${latest.date}` : "日期未知";
+    document.getElementById("heroPlat").textContent =
+      `${PROD_NAME[latest.product]} · ${PLAT_NAME[latest.platform]} · ${latest.ext} 完整安装包`;
     heroUrl.textContent = latest.url;
     heroUrl.title = latest.url;
     heroDl.href = latest.url;
@@ -463,13 +616,12 @@ function paintHeader(updatedAt){
     document.getElementById("heroVer").textContent  = "—";
     document.getElementById("heroSize").textContent = "—";
     document.getElementById("heroDate").textContent = "—";
+    document.getElementById("heroPlat").textContent = "—";
     heroUrl.textContent = "";
     heroUrl.title = "";
     heroDl.removeAttribute("href");
     document.getElementById("heroCopy").onclick = null;
   }
-  document.getElementById("statCount").textContent = DATA.length;
-  document.title = `剪映专业版 · 各版本官方下载地址（${DATA.length} 个）`;
 }
 
 function dateOnly(v){
@@ -477,6 +629,17 @@ function dateOnly(v){
   const s = String(v);
   const m = s.match(/\d{4}-\d{2}-\d{2}/);
   return m ? m[0] : s.slice(0, 10);
+}
+
+// ---------- 筛选按钮计数 ----------
+function paintCounts(){
+  const cnt = { all: DATA.length };
+  ["jianying", "capcut"].forEach(p => cnt[p] = DATA.filter(d => d.product === p).length);
+  ["win-x64", "win-arm64", "mac", "android"].forEach(p => cnt[p] = DATA.filter(d => d.platform === p).length);
+  document.querySelectorAll("[data-cnt]").forEach(el => {
+    const k = el.dataset.cnt;
+    el.textContent = cnt[k] ? cnt[k] : "";
+  });
 }
 
 // ---------- 载入：页面不含任何内置版本数据，全部来自数据文件 ----------
@@ -501,7 +664,9 @@ function applyData(list, chipHtml){
     chip.hidden = true;
   }
   document.getElementById("statDot").className = "dot";
-  paintHeader();
+  document.getElementById("statCount").textContent = DATA.length;
+  document.title = `剪映 / CapCut · 各版本官方下载地址（${DATA.length} 个）`;
+  paintCounts();
   render();
 }
 
@@ -512,7 +677,8 @@ function failData(msg){
   chip.innerHTML = "读取数据失败";
   chip.hidden = false;
   document.getElementById("statDot").className = "dot warn";
-  paintHeader();
+  document.getElementById("statCount").textContent = "0";
+  paintCounts();
   render();
 }
 
@@ -552,10 +718,24 @@ async function load(){
 }
 
 // ---------- 交互 ----------
+function bindSeg(id, onPick){
+  const seg = document.getElementById(id);
+  seg.querySelectorAll("button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      seg.querySelectorAll("button").forEach(b => b.classList.remove("on"));
+      btn.classList.add("on");
+      onPick(btn.dataset.v);
+      render();
+    });
+  });
+}
+bindSeg("segProduct", v => { fProduct = v; });
+bindSeg("segPlatform", v => { fPlatform = v; });
+
 qEl.addEventListener("input", render);
-document.querySelectorAll(".seg button").forEach(btn => {
+document.querySelectorAll("[data-sort]").forEach(btn => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".seg button").forEach(b => b.classList.remove("on"));
+    document.querySelectorAll("[data-sort]").forEach(b => b.classList.remove("on"));
     btn.classList.add("on");
     sortDir = btn.dataset.sort;
     render();
