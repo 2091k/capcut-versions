@@ -1,0 +1,75 @@
+name: CapCut Version Collector
+
+on:
+  schedule:
+    - cron: '39 10 * * *'  # 每天北京时间 18:39（UTC 10:39）运行，避开整点调度高峰
+  workflow_dispatch:
+    inputs:
+      action:
+        description: '运行模式'
+        required: true
+        default: 'monitor'
+        type: choice
+        options:
+          - monitor    # 增量采集，更新 versions.json 与 RELEASE_LOG.md
+          - baseline   # 全量重建历史目录（--deep）
+
+permissions:
+  contents: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GITHUB_REPOSITORY: ${{ github.repository }}
+
+concurrency:
+  group: capcut-versions-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    if: github.event_name == 'schedule' || inputs.action == 'monitor' || inputs.action == 'baseline'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Setup environment
+        run: |
+          chmod +x scripts/*.sh
+          python3 --version
+
+      - name: Collect versions
+        run: |
+          if [ "${{ inputs.action }}" = "baseline" ]; then
+            ./scripts/monitor.sh collect --deep
+          else
+            ./scripts/monitor.sh collect
+          fi
+
+      - name: Regenerate release log
+        run: ./scripts/monitor.sh log
+
+      - name: Commit catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add versions.json RELEASE_LOG.md
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: update versions $(date -u +%F)"
+            BRANCH="${GITHUB_REF_NAME:-main}"
+            for i in 1 2 3; do
+              git fetch origin "$BRANCH"
+              git rebase "origin/$BRANCH" || { git rebase --abort; sleep 5; continue; }
+              if git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$BRANCH"; then
+                exit 0
+              fi
+              sleep 5
+            done
+            exit 1
+          fi
