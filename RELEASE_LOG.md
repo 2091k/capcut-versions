@@ -138,10 +138,11 @@
 | 2026-11-03 | **2.0.0.4048** | 345.7 MiB | `9AB919F6` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_pro_2_0_0_4048_jianyingpro_0.exe) |
 | 2026-11-03 | **1.7.0.3739** | 342.2 MiB | `074291AE` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_pro_1_7_0_3739_jianyingpro_0.exe) |
 
-### Windows ARM64 (4)
+### Windows ARM64 (5)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | **12.0.0.15020** | 1.1 GiB | `30f89da5` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_0_0_15031_jianyingpro_msstore_arm64ec_arm64ec.exe) |
 | 2026-12-03 | **11.9.3.14954** | 945.4 MiB | `90067a45` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_8_0_14782_jianyingpro_msstore_arm64ec_arm64ec.exe) |
 | 2026-11-14 | **11.8.0.14742** | 945.4 MiB | `90067a45` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_8_0_14782_jianyingpro_msstore_arm64ec_arm64ec.exe) |
 | 2026-11-03 | **11.7.0.14652** | 863.7 MiB | `9d67f8e4` | [下载](https://cdn.storeedgefd.dsx.mp.microsoft.com/wus2/cachedpackages/82056990/2aebf1f9-6567-4864-9bb5-2b5c31cbc56f/9d67f8e45700cde2f0a8aa729f0792edc5a85f55bab9ae590240d10e14f739b9/file) |
