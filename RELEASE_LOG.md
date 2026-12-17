@@ -285,10 +285,12 @@
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [下载](https://cdn.storeedgefd.dsx.mp.microsoft.com/wus2/cachedpackages/75794860/3182ca1d-d6c4-4153-b08a-881238c2b4e1/189b2981705b17527380984200f8d929899935fb50cc9545226259088f5af08e/file) |
 | 2026-11-12 | **Unknown** | 610.3 MiB | `be018962` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_8_0_4215_capcutpc_msstore_arm64ec_arm64ec.exe) |
 
-### macOS (33)
+### macOS (35)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | **10.1.5-beta1.4931** | 1.4 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_5-beta1_4931_capcutpc_beta_creatortool_nosandbox.dmg) |
+| 2026-12-17 | **10.1.0-beta4.4932** | 1.3 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0-beta4_4932_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-16 | **10.1.0-beta3.4930** | 1.3 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0-beta3_4930_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-15 | **10.1.0-beta2.4927** | 1.3 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0-beta2_4927_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-15 | **10.0.0.4893** | 1.3 GiB | `b4c871a6` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4893_capcutpc_0_creatortool_nosandbox.dmg) |
