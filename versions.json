@@ -29,7 +29,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 206
   },
   {
@@ -3462,7 +3462,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "jianying-win-arm64-11.9.3.14954",
@@ -3547,7 +3547,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 0
   },
   {
@@ -3565,7 +3565,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 0
   },
   {
@@ -3583,7 +3583,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 0
   },
   {
@@ -3861,7 +3861,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "capcut-win-x64-9.9.0.4252",
@@ -4038,7 +4038,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 206
   },
   {
@@ -4056,7 +4056,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 206
   },
   {
@@ -8093,7 +8093,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "capcut-win-arm64-9.8.0.4213",
@@ -8128,7 +8128,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 206
   },
   {
@@ -8190,7 +8190,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "capcut-mac-10.1.0-beta5.4941",
@@ -8277,7 +8277,7 @@
    "released": false,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "http_status": 206
   },
   {
@@ -8828,5 +8828,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-12-20T15:48:31Z"
+ "updated_at": "2026-12-21T19:56:02Z"
 }
