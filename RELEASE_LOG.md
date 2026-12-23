@@ -6,10 +6,11 @@
 
 ## 剪映 (国内版)
 
-### Windows x64 (127)
+### Windows x64 (128)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | **12.1.0.15067** | 1.1 GiB | `4796A729` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_1_0_15067_jianyingpro_0_creatortool.exe) |
 | 2026-12-11 | **12.0.0.15020** | 1.1 GiB | `ECAF5607` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_0_0_15020_jianyingpro_0_creatortool.exe) |
 | 2026-12-03 | **11.9.3.14954** | 949.9 MiB | `0b771c09` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14954_jianyingpro_msstore_creatortool.exe) |
 | 2026-12-01 | **11.9.3.14945** | 949.8 MiB | `41805ff0` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14945_jianyingpro_0_creatortool.exe) |
@@ -155,10 +156,11 @@
 | 2026-11-03 | **5.5.0.9965** | 837.1 MiB | `-` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_5_5_0_9965_jianyingpro_0_creatortool.dmg) |
 | 2026-11-03 | **4.2.0-beta-nvidia** | 902.7 MiB | `-` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_4_2_0_jianyingpro_beta_nvidia_creatortool.dmg) |
 
-### Android (13)
+### Android (14)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | **22.7.0** | 377.5 MiB | `-` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/4903_227001600/videocut_1001242b_v4903_227001600_1174_1797992971.apk) |
 | 2026-12-15 | **22.6.0** | 481.7 MiB | `-` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_226001600/videocut_360_1775_jianrong_v18076_226001600_4d3e_1797318413.apk) |
 | 2026-12-08 | **22.5.0** | 478.8 MiB | `acb2e7d8` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_225001600/videocut_360_1775_jianrong_v18076_225001600_89ca_1796713451.apk) |
 | 2026-12-02 | **22.4.0** | 470.1 MiB | `c9f7464a` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_224001600/videocut_360_1775_jianrong_v18076_224001600_2378_1796114432.apk) |
@@ -175,10 +177,11 @@
 
 ## CapCut (国际版)
 
-### Windows x64 (95)
+### Windows x64 (96)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-19 | **10.1.0.4336** | 596.3 MiB | `533880D5` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0_4336_capcutpc_0_creatortool.exe) |
 | 2026-12-08 | **10.0.0.4298** | 613.5 MiB | `caa8bd7d` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4298_capcutpc_0_creatortool.exe) |
 | 2026-11-22 | **9.9.0.4252** | 602.5 MiB | `e16ecf18` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_9_0_4252_capcutpc_0_creatortool.exe) |
 | 2026-11-10 | **9.8.0.4213** | 597.6 MiB | `0bc1ffb2` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_8_0_4213_capcutpc_0_creatortool.exe) |
@@ -275,10 +278,11 @@
 | 2026-11-03 | **1.0.5.80** | 333.3 MiB | `1B49A50D` | [下载](https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/packages/CapCut_1_0_5_80_capcutpc_0.exe) |
 | 2026-11-12 | **Unknown** | 588.5 MiB | `aa9e41de` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_7_0_4153_capcutpc_msstore_creatortool.exe) |
 
-### Windows ARM64 (5)
+### Windows ARM64 (6)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | **10.1.0.4336** | 609.3 MiB | `1f460885` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0_4344_capcutpc_msstore_arm64ec_arm64ec.exe) |
 | 2026-12-11 | **10.0.0.4298** | 620.6 MiB | `8f38e639` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4299_capcutpc_msstore_arm64ec_arm64ec.exe) |
 | 2026-11-13 | **9.8.0.4213** | 610.3 MiB | `be018962` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_8_0_4215_capcutpc_msstore_arm64ec_arm64ec.exe) |
 | 2026-11-03 | **9.7.0.4156** | 601.9 MiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_7_0_4156_capcutpc_msstore_arm64ec_arm64ec.exe) |
