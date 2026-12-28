@@ -29,7 +29,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 206
   },
   {
@@ -3493,7 +3493,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "jianying-win-arm64-12.0.0.15020",
@@ -3596,7 +3596,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 0
   },
   {
@@ -3614,7 +3614,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 0
   },
   {
@@ -3632,7 +3632,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 0
   },
   {
@@ -3927,7 +3927,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "capcut-win-x64-10.0.0.4298",
@@ -4146,7 +4146,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 206
   },
   {
@@ -4164,7 +4164,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 206
   },
   {
@@ -8201,7 +8201,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "capcut-win-arm64-10.0.0.4298",
@@ -8254,7 +8254,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 206
   },
   {
@@ -8301,6 +8301,23 @@
    "last_seen": "2026-12-10"
   },
   {
+   "id": "capcut-mac-10.2.0-beta1.5013",
+   "product": "capcut",
+   "platform": "mac",
+   "version": "10.2.0-beta1.5013",
+   "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_2_0-beta1_5013_capcutpc_beta_creatortool_nosandbox.dmg",
+   "size": 1559136933,
+   "sha256": null,
+   "release_date": null,
+   "source": "capcut-settings",
+   "asset_name": "CapCut_10_2_0-beta1_5013_capcutpc_beta_creatortool_nosandbox.dmg",
+   "first_seen": "2026-12-28",
+   "released": false,
+   "dead": false,
+   "alternates": [],
+   "http_status": 206
+  },
+  {
    "id": "capcut-mac-10.1.5-beta1.4931",
    "product": "capcut",
    "platform": "mac",
@@ -8316,7 +8333,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "capcut-mac-10.1.0-beta5.4941",
@@ -8403,7 +8420,7 @@
    "released": false,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "http_status": 206
   },
   {
@@ -8954,5 +8971,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-12-27T17:05:12Z"
+ "updated_at": "2026-12-28T21:06:06Z"
 }
