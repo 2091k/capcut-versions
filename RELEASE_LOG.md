@@ -157,10 +157,11 @@
 | 2026-11-03 | **5.5.0.9965** | 837.1 MiB | `-` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_5_5_0_9965_jianyingpro_0_creatortool.dmg) |
 | 2026-11-03 | **4.2.0-beta-nvidia** | 902.7 MiB | `-` | [下载](https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_4_2_0_jianyingpro_beta_nvidia_creatortool.dmg) |
 
-### Android (14)
+### Android (15)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | **22.8.0** | 379.1 MiB | `-` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/4903_228001600/videocut_1001242b_v4903_228001600_0908_1798512393.apk) |
 | 2026-12-23 | **22.7.0** | 377.5 MiB | `-` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/4903_227001600/videocut_1001242b_v4903_227001600_1174_1797992971.apk) |
 | 2026-12-15 | **22.6.0** | 481.7 MiB | `-` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_226001600/videocut_360_1775_jianrong_v18076_226001600_4d3e_1797318413.apk) |
 | 2026-12-08 | **22.5.0** | 478.8 MiB | `acb2e7d8` | [下载](https://lf9-apk.ugapk.cn/package/apk/videocut/18076_225001600/videocut_360_1775_jianrong_v18076_225001600_89ca_1796713451.apk) |
@@ -290,10 +291,11 @@
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [下载](https://cdn.storeedgefd.dsx.mp.microsoft.com/wus2/cachedpackages/75794860/3182ca1d-d6c4-4153-b08a-881238c2b4e1/189b2981705b17527380984200f8d929899935fb50cc9545226259088f5af08e/file) |
 | 2026-11-12 | **Unknown** | 610.3 MiB | `be018962` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_8_0_4215_capcutpc_msstore_arm64ec_arm64ec.exe) |
 
-### macOS (37)
+### macOS (38)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | **10.2.0-beta2.5016** | 1.4 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_2_0-beta2_5016_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-28 | **10.2.0-beta1.5013** | 1.5 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_2_0-beta1_5013_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-17 | **10.1.5-beta1.4931** | 1.4 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_5-beta1_4931_capcutpc_beta_creatortool_nosandbox.dmg) |
 | 2026-12-18 | **10.1.0-beta5.4941** | 1.3 GiB | `-` | [下载](https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0-beta5_4941_capcutpc_beta_creatortool_nosandbox.dmg) |
